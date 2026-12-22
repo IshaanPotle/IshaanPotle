@@ -1,10 +1,11 @@
 <div align="center">
   <a href="https://ishaanpotle.github.io/">
     <picture>
-      <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/war-room/hero-dark.png" />
-      <source media="(prefers-reduced-motion: reduce)" srcset="assets/war-room/hero-light.png" />
-      <source media="(prefers-color-scheme: dark)" srcset="assets/war-room/hero-dark.gif" />
-      <source media="(prefers-color-scheme: light)" srcset="assets/war-room/hero-light.gif" />
+      <!-- Prefer GIF playback; PNG sources are only format fallbacks. -->
+      <source type="image/gif" media="(prefers-color-scheme: dark)" srcset="assets/war-room/hero-dark.gif" />
+      <source type="image/gif" srcset="assets/war-room/hero-light.gif" />
+      <source type="image/png" media="(prefers-color-scheme: dark)" srcset="assets/war-room/hero-dark.png" />
+      <source type="image/png" srcset="assets/war-room/hero-light.png" />
       <img src="assets/war-room/hero-dark.gif" alt="A wooden war-room table: terrain tiles form a world map, assemble into a cargo ship, and return. A red thread and a tanpura sit beside the map. Visit my portfolio." width="100%" />
     </picture>
   </a>
